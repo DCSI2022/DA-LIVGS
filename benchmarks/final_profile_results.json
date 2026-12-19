@@ -398,5 +398,27 @@
     },
     "note": "CBD and Bright are close to the archived paper profile. GEODE remains lower in this rerun because the frontend trajectory differs from the archived run. The generated outputs remain outside the repository.",
     "dependency_note": "The current release build was validated with OpenCV 4.7 and PCL 1.13.1. The archived paper executable links system OpenCV 4.2, and GEODE is sensitive to this runtime difference."
+  },
+  "manuscript_table_scope": {
+    "source": "current manuscript Table V",
+    "campus_frontend_config": "catkin_ws/src/da_livgs_frontend/config/da_livgs_airy_right.yaml",
+    "note": "The three campus values below are the manuscript rows produced with the right-camera configuration. The archived records remain unchanged because their hashes correspond to an earlier canonical audit run.",
+    "campus_rendering_metrics": {
+      "airy-campus-field": {
+        "psnr": 20.76,
+        "ssim": 0.752,
+        "lpips": 0.314
+      },
+      "airy-campus-slope": {
+        "psnr": 21.38,
+        "ssim": 0.666,
+        "lpips": 0.321
+      },
+      "airy-campus-trees": {
+        "psnr": 18.15,
+        "ssim": 0.615,
+        "lpips": 0.285
+      }
+    }
   }
 }

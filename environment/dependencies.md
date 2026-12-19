@@ -11,4 +11,4 @@ export DA_LIVGS_DEPENDENCY_ROOT=/home/yt/Libraries
 export DA_LIVGS_CMAKE_ARGS="-DCeres_DIR=$DA_LIVGS_DEPENDENCY_ROOT/ceres-2.0.0/install/lib/cmake/Ceres -DLIVOX_SDK_ROOT=$DA_LIVGS_DEPENDENCY_ROOT/livox-sdk-2.3.0/install"
 ```
 
-The validated build used PCL 1.13.1. With the local ROS, CUDA, LibTorch, TensorRT, Ceres, Livox SDK, PCL, Eigen, and GLM installations exposed through the documented variables, both production targets completed compilation and linking. The compiler emitted upstream deprecation warnings from TensorRT, LibTorch, and CUDA headers. No build or devel artifacts are retained in this repository.
+The complete source release was validated with PCL 1.13.1. This pre-acceptance snapshot omits the mapping implementation required for a full build, so the paragraph above describes the environment expected by the complete release rather than a build claim for this checkout. No build or devel artifacts are retained in this repository.
