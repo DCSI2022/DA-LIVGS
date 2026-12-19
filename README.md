@@ -130,11 +130,13 @@ Validation is enabled for the complete source release and checks the mapping end
 python3 scripts/validate_run.py /tmp/da_livgs_runs/cbd
 ```
 
-## Paper figures and main tables 📊
+## Results 📊
 
-The following figures and tables are the complete versions used in the current manuscript. The numerical values follow the paper-profile configuration recorded in [`benchmarks/final_profile_results.json`](benchmarks/final_profile_results.json). `F` denotes an unsuccessful run or a result rejected by the evaluation checks.
+Selected results from the paper are shown below. They cover localization under geometric degradation, rendering under changing appearance, and qualitative comparisons across public sequences. The numbers use the final paper profile recorded in [`benchmarks/final_profile_results.json`](benchmarks/final_profile_results.json). `F` denotes an unsuccessful run or a result rejected by the evaluation checks.
 
 ### Figure 1. Comprehensive performance overview
+
+Figure 1 summarizes the localization and rendering behavior of DA-LIVGS across degraded public and self-collected environments.
 
 <p align="center">
   <img src="docs/assets/paper/figure_01_overview.png" alt="Comprehensive performance overview of DA-LIVGS" width="100%" />
@@ -142,11 +144,15 @@ The following figures and tables are the complete versions used in the current m
 
 ### Figure 7. Public-sequence rendering comparison
 
+Figure 7 compares the reference view, competing renderers, and shared-range RGB error maps on representative public sequences.
+
 <p align="center">
   <img src="docs/assets/paper/figure_07_public_rendering.png" alt="Cross-method rendering comparison on public sequences" width="100%" />
 </p>
 
 ### Figure 8. Cross-scene rendering comparison
+
+Figure 8 shows matched loss-held-out views for local G-LIC2 and DA-LIVGS. The shared error scale highlights the reduction of broad surface and structural residuals.
 
 <p align="center">
   <img src="docs/assets/paper/figure_08_cross_scene.png" alt="Cross-scene rendering comparison between local G-LIC2 and DA-LIVGS" width="100%" />
@@ -154,7 +160,7 @@ The following figures and tables are the complete versions used in the current m
 
 ### Table II. GEODE ATE RMSE in metres
 
-The table below is cropped directly from the current manuscript PDF.
+Table II reports trajectory RMSE on the seven GEODE sequences. DA-LIVGS completes all sequences and reduces the equal-weight mean ATE from 0.834 m to 0.504 m relative to local G-LIC2.
 
 <p align="center">
   <img src="docs/assets/paper/table_ii_geode_ate.png" alt="Table II, GEODE ATE RMSE" width="100%" />
@@ -162,7 +168,7 @@ The table below is cropped directly from the current manuscript PDF.
 
 ### Table IV. Public-sequence rendering comparison
 
-The table below is cropped directly from the current manuscript PDF. Values are reported as PSNR, SSIM, and LPIPS.
+Table IV reports PSNR, SSIM, and LPIPS on five public sequences. Higher PSNR and SSIM and lower LPIPS indicate better rendering quality.
 
 <p align="center">
   <img src="docs/assets/paper/table_iv_public_rendering.png" alt="Table IV, public-sequence rendering comparison" width="100%" />
@@ -170,13 +176,13 @@ The table below is cropped directly from the current manuscript PDF. Values are 
 
 ### Table V. Loss-held-out rendering on GEODE and campus sequences
 
-The table below is cropped directly from the current manuscript PDF. Values are reported as PSNR, SSIM, and LPIPS.
+Table V reports loss-held-out PSNR, SSIM, and LPIPS on GEODE and the self-collected campus sequences. Each method builds its map along its own estimated trajectory.
 
 <p align="center">
   <img src="docs/assets/paper/table_v_geode_campus_rendering.png" alt="Table V, loss-held-out rendering" width="100%" />
 </p>
 
-The full machine-readable profile and per-view hashes remain in `benchmarks/final_profile_results.json`. The same file records the current manuscript campus rows under `manuscript_table_scope`, which use the right-camera frontend configuration `da_livgs_airy_right.yaml`; the older hashed audit records are preserved unchanged.
+The machine-readable profile and per-view hashes are available in `benchmarks/final_profile_results.json`. The campus rows use the right-camera frontend configuration `da_livgs_airy_right.yaml`.
 
 ## Citation 📄
 
